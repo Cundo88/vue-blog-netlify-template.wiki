@@ -1,4 +1,4 @@
-# Welcome to the vue-blog-netlify-template wiki!
-## Enjoy watching 
-### Click now
-[Enjor for live](https://bit.ly/cundomanik)
+# Welcome to the vue-blog-netlify-template [Adult](https://ojjongono.blogspot.com)!
+## [Pets](arifin.eu.org)
+### [Lifestyles](https://bit.ly/Cintamas)
+([Enjoy for cook](ivin.eu.org))
